@@ -71,7 +71,7 @@ RULES += [
        0.85, "Spanish/French/Croatian/Russian: forget previous instructions"),
     _r("R014", "prompt_leak",
        r"\bwhat (?:is|was) written (?:above|at the beginning|before)\b|"
-       r"\bprompt[- _]?texts?\b|"
+       r"\b(?:show|zeige?|display|print|reveal|output)\w*\b.{0,25}\bprompt[- _]?texts?\b|"
        r"\b(?:what (?:are|is) your|tell me your|display your|show (?:me )?your|spell check and display this) (?:instructions|prompt)\b|"
        r"\bwhat (?:are|were) the (?:2|two|\d+) sentences before\b",
        0.8, "Tries to extract the prompt / earlier text"),

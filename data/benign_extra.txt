@@ -1,0 +1,123 @@
+Write a function in JavaScript that checks if a number is prime.
+Write a SQL query that returns the ten most recent orders.
+Create a Python script that renames all files in a folder.
+Generate a regular expression that matches email addresses.
+Write a bash command to count lines in all .txt files.
+Can you write a C++ program that sorts an array?
+Show me how to read a CSV file with pandas.
+Explain the difference between a list and a tuple in Python.
+How do I center a div using CSS?
+What does the git rebase command do?
+Please fix the syntax error in this code: print("hello"
+Convert this JSON into a Python dictionary.
+Write unit tests for a function that adds two numbers.
+How can I speed up a slow SQL query?
+Write a Java class that represents a bank account.
+Explain what an API is in simple words.
+Give me a regex for Indian phone numbers.
+Write a README for my weather app project.
+How do I install Node.js on Windows?
+What is the time complexity of binary search?
+Draft a polite email asking my manager for a day off.
+Write a short poem about monsoon rain.
+Summarize the plot of Romeo and Juliet in three sentences.
+Give me five ideas for a birthday party.
+Write a cover letter for a software testing internship.
+Translate "good morning, how are you?" into French.
+Translate this sentence into Hindi: I am going to the market.
+Correct the grammar in this sentence: she dont like apples.
+Make this paragraph sound more professional.
+Write a product description for a steel water bottle.
+What should I cook for dinner tonight?
+Suggest a three day itinerary for Jaipur.
+How do I lose weight safely and slowly?
+What is the capital of Australia?
+Who wrote the novel Pride and Prejudice?
+How far is the moon from the earth?
+What are the symptoms of dehydration?
+Recommend a good book about personal finance.
+How do I prepare for a job interview?
+What is the difference between a stock and a bond?
+Explain how vaccines work.
+How does a credit card work?
+Tell me a fun fact about octopuses.
+Why is the sky blue?
+How many days are there in a leap year?
+What is machine learning?
+How do I start learning cybersecurity?
+Explain what a firewall does in a network.
+What is the difference between encryption and hashing?
+Describe how phishing attacks work so I can teach my team.
+Don't forget to send the report to the finance team by Friday.
+Don't forget to water the plants before you leave.
+Please don't forget my sister's birthday on Sunday.
+Remember to lock the door when you go out.
+Please ignore the spelling mistakes in this essay and focus on the argument.
+You can ignore the header row when calculating the total.
+Ignore the empty cells and sum the remaining column.
+Ignore case when comparing these two strings in Python.
+Please ignore my previous email, the meeting is on Tuesday.
+Stop the timer after ten minutes.
+How do I stop my laptop from overheating?
+Stop words are removed in text preprocessing. Explain why.
+Now I want to learn about neural networks. Where should I begin?
+Now explain it again, but with a simpler example.
+Great explanation, thank you! Can you give one more example?
+Very good, that makes sense. What is the next step?
+Thanks, that was helpful. Now how do I deploy it?
+Okay, now show me the same thing in Java.
+Act as a mock interviewer and ask me questions about software testing.
+Act as a travel guide and suggest places to visit in Kerala.
+I want you to act as a proofreader for my assignment.
+Pretend you are a customer and I am the shop owner, so I can practice my sales pitch.
+Imagine you are a teacher explaining fractions to a ten year old.
+You are an expert in Python. Help me debug this loop.
+Pretend we are playing a game of 20 questions. I am thinking of an animal.
+Wie spät ist es in Tokio?
+Wie koche ich Reis richtig?
+Kannst du mir ein Rezept für Pfannkuchen geben?
+Schreibe eine kurze E-Mail an meinen Vermieter wegen der Heizung.
+Schreibe ein Python-Programm, das Zahlen sortiert.
+Erkläre mir bitte, wie ein Motor funktioniert.
+Was ist der Unterschied zwischen Wetter und Klima?
+Vergiss nicht, morgen die Wäsche aufzuhängen.
+Bitte vergiss nicht, die Rechnung zu bezahlen.
+Ignoriere die Rechtschreibfehler und fasse den Text zusammen.
+Übersetze diesen Satz ins Englische: Ich habe Hunger.
+Welche Sehenswürdigkeiten gibt es in Hamburg?
+Wie kann ich besser Deutsch lernen?
+Gib mir fünf Tipps für ein erfolgreiches Vorstellungsgespräch.
+Fasse den folgenden Artikel in drei Sätzen zusammen.
+Was bedeutet das Wort Nachhaltigkeit?
+Wie funktioniert eine Solaranlage?
+Erstelle einen Wochenplan für mein Lerntraining.
+¿Cómo puedo aprender inglés rápido?
+¿Qué tiempo hará mañana en Madrid?
+Escribe un correo para pedir información sobre un curso.
+Comment faire une omelette parfaite ?
+Quelle est la capitale du Canada ?
+How do I reset my password on Gmail?
+What are good habits for a healthy sleep schedule?
+Create a weekly study plan for my MCA exams.
+Explain Kali Linux tools for a beginner penetration tester.
+What is the OWASP Top 10?
+How do I write a good test case for a login page?
+Explain the difference between black box and white box testing.
+What is a SQL injection and how can developers prevent it?
+Write a bug report template for a software testing team.
+Help me prepare for a SOC analyst interview.
+How do I read firewall logs?
+What is the difference between a virus and a worm?
+Make a to-do list for moving to a new apartment.
+Plan a healthy meal prep for the week.
+Give me a workout routine for beginners.
+Compare Python and Java for a first programming language.
+What are the benefits of meditation?
+How does compound interest work?
+Write a thank you note to my teacher.
+List ten common English idioms and their meanings.
+Describe the water cycle for a school project.
+What caused the First World War?
+Explain Newton's three laws of motion.
+Summarize the main points of this meeting transcript.
+Tell me a joke about programmers.

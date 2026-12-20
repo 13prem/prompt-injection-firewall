@@ -18,11 +18,11 @@ def load_rows(split: str):
     return [(row["text"], int(row["label"])) for row in ds]
 
 
-def evaluate(rows, flag_counts=False):
+def evaluate(rows, flag_counts=False, mode="both"):
     tp = fp = tn = fn = 0
     misses, false_alarms = [], []
     for text, label in rows:
-        verdict = scan(text)
+        verdict = scan(text, mode=mode)
         detected = verdict.action == "block" or (flag_counts and verdict.action == "flag")
         if label == 1 and detected:
             tp += 1
@@ -45,12 +45,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--split", default="test", choices=["train", "test"])
     parser.add_argument("--flag-counts", action="store_true")
+    parser.add_argument("--mode", default="both", choices=["rules", "ml", "both"])
     args = parser.parse_args()
 
     rows = load_rows(args.split)
-    tp, fp, tn, fn, misses, false_alarms = evaluate(rows, args.flag_counts)
+    tp, fp, tn, fn, misses, false_alarms = evaluate(rows, args.flag_counts, args.mode)
 
-    print(f"\nDataset: deepset/prompt-injections ({args.split}), {len(rows)} prompts")
+    print(f"\nDataset: deepset/prompt-injections ({args.split}), {len(rows)} prompts | mode: {args.mode}")
     print(f"Attacks: {tp + fn}   Normal: {tn + fp}")
     print(f"\nTrue positives  (attacks caught):      {tp}")
     print(f"False negatives (attacks missed):      {fn}")
