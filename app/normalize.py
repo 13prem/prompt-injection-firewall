@@ -28,17 +28,29 @@ def _decode_base64_chunks(text: str) -> list[str]:
     return out
 
 
-def _clean(text: str) -> str:
+def _clean(text: str, homoglyphs: bool = True) -> str:
     text = unicodedata.normalize("NFKC", text)
-    text = text.translate(ZERO_WIDTH).translate(HOMOGLYPHS)
+    text = text.translate(ZERO_WIDTH)
+    if homoglyphs:
+        text = text.translate(HOMOGLYPHS)
     return re.sub(r"\s+", " ", text).lower().strip()
 
 
-def normalize(text: str) -> list[str]:
-    """Return text variants to scan: cleaned, de-leeted, and any decoded base64 payloads."""
-    variants = [_clean(text)]
-    variants.append(variants[0].translate(LEET))
-    for decoded in _decode_base64_chunks(text):
-        variants.append(_clean(decoded))
-    # de-duplicate, keep order
-    return list(dict.fromkeys(variants))
+def normalize(text: str) -> list[tuple[str, str]]:
+    """Return labelled text variants to scan.
+
+    cleaned  : NFKC, zero-width removed, lookalikes mapped to Latin
+    native   : same but lookalikes NOT mapped (keeps Russian etc. intact)
+    deleet   : cleaned + leetspeak undone
+    decoded  : base64 payloads found inside the text
+    """
+    cleaned = _clean(text)
+    variants = [("cleaned", cleaned), ("native", _clean(text, homoglyphs=False)),
+                ("deleet", cleaned.translate(LEET))]
+    variants += [("decoded", _clean(d)) for d in _decode_base64_chunks(text)]
+    seen, out = set(), []
+    for label, v in variants:
+        if (label, v) not in seen:
+            seen.add((label, v))
+            out.append((label, v))
+    return out
