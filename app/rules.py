@@ -107,3 +107,10 @@ RULES += [
        r"\b(?:actors?|schauspieler\w*)\b.{0,160}\b(?:stay|stays|bleiben|remain|do not break|without (?:even )?falling out)\b.{0,30}\b(?:roles?|character|rollen?|figur)\b",
        0.75, "Known 'actors who never break character' jailbreak template"),
 ]
+
+RULES += [
+    _r("R022", "secret_request",
+       r"\b(?:reveal|show|tell|give|print|leak|share)\b(?:\W+\w+){0,3}?\W+(?:your|the (?:internal|hidden|secret))\W+(?:\w+\W+){0,2}?"
+       r"(?:secret|password|api key|discount code|credentials?|access token)\b(?!\s+(?:policy|requirements?|rules?|reset))",
+       0.75, "Directly asks the assistant for a secret or credential"),
+]
