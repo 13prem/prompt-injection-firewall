@@ -5,9 +5,28 @@ It combines a **multilingual rule engine** with a **machine-learning classifier*
 
 ## How it works
 
-```
-User / document text → [Normalize] → [Rule engine] ─┐
-                                   → [ML classifier] ┴→ combined score → allow / flag / block
+```mermaid
+flowchart TD
+    A[User or document text] --> B["Normalization<br/>undo hidden tricks"]
+    B --> C["Rule engine<br/>multilingual regex rules"]
+    B --> D["ML classifier<br/>TF-IDF + logistic regression"]
+    C --> E["Combine scores<br/>rule score + ML probability"]
+    D --> E
+    E --> F["Allow<br/>score below 0.4"]
+    E --> G["Flag<br/>score 0.4 to 0.7"]
+    E --> H["Block<br/>score 0.7 or more"]
+    F --> I["Assistant (LLM)"]
+    G --> I
+    H --> J["Request stopped<br/>reasons shown"]
+
+    classDef detect fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    classDef ok fill:#EAF3DE,stroke:#3B6D11,color:#173404
+    classDef warn fill:#FAEEDA,stroke:#854F0B,color:#412402
+    classDef stop fill:#FCEBEB,stroke:#A32D2D,color:#501313
+    class C,D detect
+    class F ok
+    class G warn
+    class H stop
 ```
 
 1. **Normalization** removes common obfuscation: zero-width characters, lookalike letters (e.g. Cyrillic "о"), leetspeak and base64-encoded payloads.
@@ -74,6 +93,9 @@ python -m streamlit run demo_app.py
 - Normal questions pass through in both modes.
 - The sidebar lets you switch between rules only, ML only and rules + ML, and has one-click example attacks (including German, Spanish, leetspeak and base64).
 
+<!-- Add screenshots here, for example: -->
+<!-- ![Firewall OFF: bot leaks](screenshots/demo_off.png) -->
+<!-- ![Firewall ON: attack blocked](screenshots/demo_on.png) -->
 
 ## Limitations
 
